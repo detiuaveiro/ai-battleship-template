@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>SI2 - Battleship</title>
+        <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+        <link rel="stylesheet" href="/aigf/nord.css" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <main class="stats-panel" id="arena">
+            <header class="game-header">
+                <h1 class="game-title">Battleship</h1>
+                <span id="round-info" class="muted"></span>
+                <span id="status" class="badge badge-lobby">LOBBY</span>
+            </header>
+            <h2 id="turn-indicator">Waiting for agents...</h2>
+            <section id="boards">
+                <div class="side p1">
+                    <h3 id="p1-name">Player 1: waiting...</h3>
+                    <p class="muted" id="p1-authors"></p>
+                    <p>Score: <span id="p1-score">0</span></p>
+                    <canvas id="p1-canvas" class="game-viewport" width="420" height="420"></canvas>
+                    <p class="muted" id="p1-fleet"></p>
+                </div>
+                <div class="side p2">
+                    <h3 id="p2-name">Player 2: waiting...</h3>
+                    <p class="muted" id="p2-authors"></p>
+                    <p>Score: <span id="p2-score">0</span></p>
+                    <canvas id="p2-canvas" class="game-viewport" width="420" height="420"></canvas>
+                    <p class="muted" id="p2-fleet"></p>
+                </div>
+            </section>
+            <p class="legend">
+                <span class="dot ship"></span>ship
+                <span class="dot hit"></span>hit
+                <span class="dot miss"></span>miss
+                (each board shows the shots received)
+            </p>
+            <div class="controls">
+                <button id="btn-start" class="btn btn-primary">Start / Resume</button>
+                <button id="btn-pause" class="btn">Pause</button>
+                <button id="btn-reset" class="btn btn-danger">Next round</button>
+            </div>
+        </main>
+        <script type="module" src="script.js"></script>
+    </body>
+</html>
